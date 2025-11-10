@@ -11,4 +11,4 @@ This circuit creates a lo-fi compressor/fuzz using the ISD1820’s automatic gai
  - **OUT:** Sets the volume of the output
 
 ### Schematic
-![ISD1820 Comp/Fuzz Schematic](docs/ISD1820_Comp_schematic.png)
+![ISD1820 Comp/Fuzz Schematic](Docs/ISD1820_Comp_schematic.png)
